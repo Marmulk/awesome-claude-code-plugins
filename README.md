@@ -345,6 +345,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [agent-decision-record](./plugins/agent-decision-record)
 - [product-org-os](./plugins/product-org-os)
 - [governor](https://github.com/0xhimanshu/governor)
+- [idea-board](https://github.com/Marmulk/idea-board-for-claude) - A private idea board on claude.ai that Claude keeps: ideas filed into themed zones, threads between related ideas, a work log with screenshots on each card, and one-click development of an idea into variants and a first step. English and French.
 
 ### Lifestyle & Entertainment
 - [ai-divination-skills](./plugins/ai-divination-skills)
